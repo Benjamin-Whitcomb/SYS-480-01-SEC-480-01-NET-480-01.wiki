@@ -1,3 +1,5 @@
+# 9/15/12
+
 ## Mount esxi iso and install esxi.
 
 ### How to access your server
@@ -34,6 +36,8 @@ Use this to configure your networking, change the hostname, and restart the netw
 You should now be able to manage esxi directly via the hostname you set, or the ip address you chose. (I set mine to super2)
 
 ![image](https://user-images.githubusercontent.com/47860616/93373283-236b4d80-f823-11ea-9237-0edb83946184.png)
+
+# 9/16/20
 
 ## ESXI Config
 
