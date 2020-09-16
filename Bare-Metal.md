@@ -51,6 +51,11 @@ Here, we will create a new directory named isos
 
 ![image](https://user-images.githubusercontent.com/47860616/93374280-7d204780-f824-11ea-951f-1eeefe3116a0.png)
 
+Once created, click upload and navigate to your isos. Again I will be grabbing one from the cyber.local share
+
+![image](https://user-images.githubusercontent.com/47860616/93375400-1ac84680-f826-11ea-9c3b-7dc1d54cc992.png)
+
+
 
 
 
