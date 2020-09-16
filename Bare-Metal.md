@@ -98,6 +98,71 @@ Use the second datastore you created earlier.
 
 The defaults are way too high for our purposes so lower the memory, and disk usage to about half the defaults. I went with 1024mb of memory and 8GB of hard disk space. **Be sure to expand the hard disk drop down and select Thin provisioned, this will save considerable hard disk space and speed up any cloning you need to do**
 
+![image](https://user-images.githubusercontent.com/47860616/93378639-ba87d380-f82a-11ea-9b5d-ef73b909009c.png)
+
+Now add two new network adapters and make sure your adapters look similar to this.
+
+![image](https://user-images.githubusercontent.com/47860616/93378823-fa4ebb00-f82a-11ea-8afd-f2d6f03b36a2.png)
+
+Chose datastore ISO file for the CD/DVD drive and find your vyos iso we recently downloaded.
+
+![image](https://user-images.githubusercontent.com/47860616/93378991-2ff3a400-f82b-11ea-9672-14ac5ba17ca9.png)
+
+Double Check your settings and click next > finish.
+
+Now spin up your vm and install vyos.
+
+## vyos config
+
+login to your new VM. 
+Vyos defaults
+login:    vyos
+password: vyos
+
+You now need to install the image. Type install image and type yes to continue, follow the prompts to install (defaults should work, choose a good password as well.)
+
+You will need to reboot manually after install using 'reboot'
+
+### Removing MAC addresses for cloning
+
+'Configure > sh int' to show interfaces and check for hw-id
+
+![image](https://user-images.githubusercontent.com/47860616/93380304-0c315d80-f82d-11ea-9e92-8867177171f8.png)
+
+We want to delete this hw-ids
+
+**REMEMBER YOU MUST 'COMMIT' AND 'SAVE' AFTER MAKING CHANGES IN VYOS**
+
+'delete interfaces ethernet eth(0-2) hw-id'
+
+![image](https://user-images.githubusercontent.com/47860616/93380529-51ee2600-f82d-11ea-92f7-c1312e0e0f39.png)
+
+also set eth0 to use dhcp
+
+'set int eth eth0 address dhcp'
+
+commit
+save
+
+'sh int'should look like this.
+
+![image](https://user-images.githubusercontent.com/47860616/93380862-d0e35e80-f82d-11ea-88b8-607c81060b86.png)
+
+Now we want to power this VM off ungracefully to avoid new hw-ids being set automatically. 
+
+![image](https://user-images.githubusercontent.com/47860616/93380971-fec8a300-f82d-11ea-96d8-c27470569866.png)
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
