@@ -41,6 +41,21 @@ For now all we are going to do is set up our datastores. Add and configure your 
 
 ![image](https://user-images.githubusercontent.com/47860616/93373414-4bf34780-f823-11ea-8a50-bd5f1c41e641.png)
 
+## ISOs, vSwitch, and VM configuration
+
+Open your main storage datastore (datastore 2 in my case, datastore1 is mostly being used for the os at this point) and click datastore browser
+
+![image](https://user-images.githubusercontent.com/47860616/93374087-37637f00-f824-11ea-8fe6-884c631c246b.png)
+
+Here, we will create a new directory named isos
+
+![image](https://user-images.githubusercontent.com/47860616/93374280-7d204780-f824-11ea-951f-1eeefe3116a0.png)
+
+
+
+
+
+
 
 
 
