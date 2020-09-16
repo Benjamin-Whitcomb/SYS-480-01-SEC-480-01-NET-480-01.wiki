@@ -199,7 +199,7 @@ only needed on eth0 because we added it earlier.
 
 ### Set System Gateway
 
-**'Set system gateway-address [address]'**
+**'set protocols static route 0.0.0.0/0 next-hop [Gateway] distance [1]'***
 
 Setting the gateway address
 
@@ -241,11 +241,17 @@ ex: 1
 
 ### Listen for DNS on WAN 
 
-**'Set service dns forwarding listen-on [interface]'**
+**'Set service dns forwarding allow-from [internal network address]'**
 
 Dns forwarding to the specific interface
 
-ex: eth1
+ex: 10.0.17.0/24
+
+**'Set service dns forwardind listen-address [Gateway of internal network]'**
+
+ex: 10.0.17.2
+
+
  
 
 
