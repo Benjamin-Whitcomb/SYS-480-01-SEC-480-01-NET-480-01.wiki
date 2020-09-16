@@ -142,6 +142,7 @@ also set eth0 to use dhcp
 'set int eth eth0 address dhcp'
 
 commit
+
 save
 
 'sh int'should look like this.
@@ -179,6 +180,7 @@ enter configure mode
 Sets the description of interface
 
 eth0: vyos gateway/vm
+
 eth1: vyos-480-wan
 
 'Set interfaces ethernet [interface] address [IP Address/subnet]'
@@ -186,6 +188,7 @@ eth1: vyos-480-wan
 Set the ip address of the specific interface
 
 eth0: 192.168.3.42 (IP of vyos on existing network)
+
 eth1: 10.0.17.2 (to be gateway of virtual network)
 
 'Delete interfaces ethernet [interface] address dhcp'
@@ -205,6 +208,7 @@ ex: 192.168.3.250 (gateway of already existing network)
 ### Set System DNS servers
 
 'Set system name-server [address]'
+
 Setting the dns server address
 
 ex: 192.168.4.4, 192.168.4.5 (your local dns servers)
