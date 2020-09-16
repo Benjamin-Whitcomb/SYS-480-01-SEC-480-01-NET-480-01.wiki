@@ -58,6 +58,28 @@ Once created, click upload and navigate to your isos. Again I will be grabbing o
 For now all we need is our firewall os (vyos) and a host os (xubuntu).
 
 
+## Virtual Machines! (and vSwitches)
+
+Now that we have our isos uploaded, lets use them.
+
+### vSwitches
+
+We need to make two new vSwitches, one for the vWAN and one for the vLAN.
+
+Go to the networking tab > Virtual Switches.
+
+Here, create two new vSwitches named LAN and WAN.
+
+We dont want any uplinks, so click the x to remove the default one.
+
+![image](https://user-images.githubusercontent.com/47860616/93376860-3b919b80-f828-11ea-82b4-79f84a4b1e64.png)
+
+
+
+
+
+
+
 
 
 
