@@ -154,7 +154,18 @@ Now we want to power this VM off ungracefully to avoid new hw-ids being set auto
 
 Once Powered off, take a snapshot and name it base.
 
-This time when we power back on we should pick up an IP. Double check with 'conf' > 'sh int' 
+This time when we power back on we should pick up an IP. Double check with 'sh int'
+
+![image](https://user-images.githubusercontent.com/47860616/93381529-ce353900-f82e-11ea-803a-af96361bd5f0.png)
+
+## basic vyos config
+
+Now we need to do a few things
+
+* Set static IPs
+
+ 
+ 
 
 
 
