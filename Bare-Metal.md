@@ -251,6 +251,30 @@ ex: 10.0.17.0/24
 
 ex: 10.0.17.2
 
+Your Vyos should be all set now, time for ubuntu
+
+## Xubuntu
+
+Now we need to create a new VM for ubuntu using similar settings to these. Again use skinny partitions.
+
+![image](https://user-images.githubusercontent.com/47860616/93390649-0727da80-f83c-11ea-830c-5b1861271382.png)
+
+Install with defaults and reboot.
+
+Update your OS if you need to.
+
+### Snapshot prep
+
+install git
+
+git clone as user (not root) in user home directory
+
+https://github.com/gmcyber/480share
+
+execute ubuntu-sealer as root. Remove cloned directory, and shutdown.
+
+
+
 
  
 
