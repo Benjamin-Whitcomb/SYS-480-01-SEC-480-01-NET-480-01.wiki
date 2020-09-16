@@ -277,6 +277,8 @@ Once your VM is shutdown you can take a snapshot and use that to dupelicate your
 
 ### OS Config
 
+Before restarting, make sure to change the network adapter to 480-WAN.
+
 All we need to do at this point is network configuration.
 
 Top right
@@ -286,6 +288,8 @@ click > network > edit connections > ethernet > wired connection 1 > click the g
 From here navigate to the ipv4 section and set the addresses as such, customized to your environment.
 
 ![image](https://user-images.githubusercontent.com/47860616/93396921-84584d00-f846-11ea-94be-3ed38e3be0a8.png)
+
+Now you should be able to reach the internet.
 
 
 
