@@ -175,18 +175,21 @@ enter configure mode
 ### Configure Interfaces
 
 'Set interfaces ethernet [interface] description ["description"]'
+
 Sets the description of interface
 
 eth0: vyos gateway/vm
 eth1: vyos-480-wan
 
 'Set interfaces ethernet [interface] address [IP Address/subnet]'
+
 Set the ip address of the specific interface
 
 eth0: 192.168.3.42 (IP of vyos on existing network)
 eth1: 10.0.17.2 (to be gateway of virtual network)
 
 'Delete interfaces ethernet [interface] address dhcp'
+
 Remove dhcp from the interface
 
 only needed on eth0 because we added it earlier.
@@ -194,6 +197,7 @@ only needed on eth0 because we added it earlier.
 ### Set System Gateway
 
 'Set system gateway-address [address]'
+
 Setting the gateway address
 
 ex: 192.168.3.250 (gateway of already existing network)
@@ -208,28 +212,33 @@ ex: 192.168.4.4, 192.168.4.5 (your local dns servers)
 ### Create NAT source rules
 
 'Set nat source rule [any number] description ["description"]'
+
 Giving description to the rule. Can be any number, unique to the box, not to network.
   
 ex: 1 and NATfromWAN 
 
-Set nat source rule [any number] outbound-interface [interface]
+'Set nat source rule [any number] outbound-interface [interface]'
+
 This is usually the interface that holds the gateway of the network/subnet
 
 ex: 1 and eth0
 
-Set nat source rule [any number] source address [ip address range of the subnet]
+'Set nat source rule [any number] source address [ip address range of the subnet]'
+
 Sets the source address of the subnet that is trying to get out or will be NATed
 
 ex: 10.0.17.0/24
 
 'Set nat source rule [any number] translation address masquerade'
+
 This is the nat part. 
 
 ex: 1
 
 ### Listen for DNS on WAN 
 
-Set service dns forwarding listen-on [interface]
+'Set service dns forwarding listen-on [interface]'
+
 Dns forwarding to the specific interface
 
 ex: eth1
