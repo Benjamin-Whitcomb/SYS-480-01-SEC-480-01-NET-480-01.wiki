@@ -55,6 +55,9 @@ Once created, click upload and navigate to your isos. Again I will be grabbing o
 
 ![image](https://user-images.githubusercontent.com/47860616/93375400-1ac84680-f826-11ea-9c3b-7dc1d54cc992.png)
 
+For now all we need is our firewall os (vyos) and a host os (xubuntu).
+
+
 
 
 
