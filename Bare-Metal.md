@@ -35,6 +35,13 @@ You should now be able to manage esxi directly via the hostname you set, or the 
 
 ![image](https://user-images.githubusercontent.com/47860616/93373283-236b4d80-f823-11ea-9237-0edb83946184.png)
 
+## ESXI Config
+
+For now all we are going to do is set up our datastores. Add and configure your datastores based on how many disks you have and name them appropriately. (it is important to mention which server each datastore is tied to if you plan on adding more servers to esxi in the future.)  
+
+![image](https://user-images.githubusercontent.com/47860616/93373414-4bf34780-f823-11ea-8a50-bd5f1c41e641.png)
+
+
 
 
 
