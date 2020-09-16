@@ -74,6 +74,40 @@ We dont want any uplinks, so click the x to remove the default one.
 
 ![image](https://user-images.githubusercontent.com/47860616/93376860-3b919b80-f828-11ea-82b4-79f84a4b1e64.png)
 
+Once these are created we need to create and connect some new port groups as well.
+Simply create a new port group for each new vSwitch, and tie them together.
+
+![image](https://user-images.githubusercontent.com/47860616/93377129-9fb45f80-f828-11ea-87e9-b7ef5ff389d1.png)
+
+Port groups should look like this
+
+![image](https://user-images.githubusercontent.com/47860616/93377218-bbb80100-f828-11ea-81cc-503311e4d0bc.png)
+
+### VMs
+
+Under the Virtual Machines tab, click Create/Register VM and choose create a new vm.
+
+We will do our firewall first, so choose an appropriate name.
+We will choose esxi 6.5 for compatibility, and our version of vyos is based on debian 10, getting this wrong will throw errors, which are annoying but probably wont break the system. Still good to get it right however. 
+
+![image](https://user-images.githubusercontent.com/47860616/93378076-e9ea1080-f829-11ea-91e4-944179669183.png)
+
+Use the second datastore you created earlier.
+
+![image](https://user-images.githubusercontent.com/47860616/93378252-2c135200-f82a-11ea-9a4b-d803d0b95724.png)
+
+The defaults are way too high for our purposes so lower the memory, and disk usage to about half the defaults. I went with 1024mb of memory and 8GB of hard disk space. **Be sure to expand the hard disk drop down and select Thin provisioned, this will save considerable hard disk space and speed up any cloning you need to do**
+
+
+
+
+
+
+
+
+
+
+
 
 
 
