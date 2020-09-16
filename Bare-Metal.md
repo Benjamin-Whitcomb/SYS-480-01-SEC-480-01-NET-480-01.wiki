@@ -22,6 +22,22 @@ Now that we have mounted the iso, we can install esxi. To do this, we will use t
 
 ![image](https://user-images.githubusercontent.com/47860616/93372712-434e4180-f822-11ea-848b-edb9cdaddaa3.png)
 
+Launch the console, and restart the system. When prompted, mash F11 to enter the boot menu and boot from your newly mounted iso. Follow the installation prompts until you reach this page.
+
+![image](https://user-images.githubusercontent.com/47860616/93372965-a6d86f00-f822-11ea-8bdc-02e818eb5546.png)
+
+Once here, you can do minor configuration by pressing F2.
+![image](https://user-images.githubusercontent.com/47860616/93373072-d1c2c300-f822-11ea-81ee-b24a2f5d3978.png)
+
+Use this to configure your networking, change the hostname, and restart the network.
+
+You should now be able to manage esxi directly via the hostname you set, or the ip address you chose. (I set mine to super2)
+
+![image](https://user-images.githubusercontent.com/47860616/93373283-236b4d80-f823-11ea-9237-0edb83946184.png)
+
+
+
+
 
 
 
