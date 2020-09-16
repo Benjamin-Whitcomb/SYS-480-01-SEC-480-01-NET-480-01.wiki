@@ -1,6 +1,20 @@
 ## Mount esxi iso and install esxi.
 
-To do this, connect to your supermicro using your ip or hostname
+### How to access your server
+
+To do this, connect to your supermicro using your ip or hostname and login with the credentials assigned (for this class) to you or that you configured on installation.
 
 ![image](https://user-images.githubusercontent.com/47860616/93371948-2a915c00-f821-11ea-9040-8dd6c905a54a.png)
+
+### Mounting the iso
+
+Make your way to the 'virtual media' and 'cd-rom image' section and point the server to the esxi iso. In this case it is pointing to an iso stored on a share used by cyber.local.
+
+![image](https://user-images.githubusercontent.com/47860616/93372172-83f98b00-f821-11ea-9b3f-547c36ef8262.png)
+
+Click mount, and device 1 should change from "no device" and look like what is pictured below
+
+![image](https://user-images.githubusercontent.com/47860616/93372513-fcf8e280-f821-11ea-87e3-ecc207f8951d.png)
+
+
 
