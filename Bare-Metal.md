@@ -16,5 +16,14 @@ Click mount, and device 1 should change from "no device" and look like what is p
 
 ![image](https://user-images.githubusercontent.com/47860616/93372513-fcf8e280-f821-11ea-87e3-ecc207f8951d.png)
 
+### Installation
+
+Now that we have mounted the iso, we can install esxi. To do this, we will use the built in html5 remote terminal.
+
+![image](https://user-images.githubusercontent.com/47860616/93372712-434e4180-f822-11ea-848b-edb9cdaddaa3.png)
+
+
+
+
 
 
