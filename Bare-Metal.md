@@ -112,7 +112,7 @@ Double Check your settings and click next > finish.
 
 Now spin up your vm and install vyos.
 
-## vyos config
+## vyos snapshot config 
 
 login to your new VM. 
 Vyos defaults
@@ -152,7 +152,9 @@ Now we want to power this VM off ungracefully to avoid new hw-ids being set auto
 
 ![image](https://user-images.githubusercontent.com/47860616/93380971-fec8a300-f82d-11ea-96d8-c27470569866.png)
 
+Once Powered off, take a snapshot and name it base.
 
+This time when we power back on we should pick up an IP. Double check with 'conf' > 'sh int' 
 
 
 
