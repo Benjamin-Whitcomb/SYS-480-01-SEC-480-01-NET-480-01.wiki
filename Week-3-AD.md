@@ -62,7 +62,9 @@ install ssh with this command
 
 Use these three commands to start, enable on startup, and enable user credentials to be accepted through the command line.
 
+Use this command to make powershell the default for ssh connections
 
+![image](https://user-images.githubusercontent.com/47860616/94066877-13231780-fdbb-11ea-93e5-e27273116a3a.png)
 
 
 
