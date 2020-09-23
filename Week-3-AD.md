@@ -102,6 +102,14 @@ Use the command 'ssh administrator@10.0.17.4' and enter your password.
 
 once logged into your ssh session we will start setting up Active Directory proper.
 
+Install ADDS
+
 ![image](https://user-images.githubusercontent.com/47860616/94071593-300f1900-fdc2-11ea-8de2-d6f823d221fe.png)
+
+Create a new forest and install DNS
+
+![image](https://user-images.githubusercontent.com/47860616/94071960-c93e2f80-fdc2-11ea-9c36-a6113f38fe76.png)
+
+
 
 
