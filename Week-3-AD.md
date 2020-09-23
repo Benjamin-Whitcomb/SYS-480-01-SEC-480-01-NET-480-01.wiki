@@ -40,6 +40,10 @@ Now that everything is updated, we need to create a deployer user through powers
 
 The commands for this are as follows:
 
+$Password = Read-Host -AsSecureString
+
+(enter your password)
+
 'New-LocalUser -Name "deployer" -Password [password]'
 
 to add new user to admin group
