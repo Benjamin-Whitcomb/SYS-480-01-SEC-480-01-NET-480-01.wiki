@@ -78,5 +78,11 @@ Finally we are going to generalize the system and shutdown. In the box we didnt 
 
 ![image](https://user-images.githubusercontent.com/47860616/94067446-ddcaf980-fdbb-11ea-85a3-eef3825249cb.png)
 
+If you get this
 
+![image](https://user-images.githubusercontent.com/47860616/94067592-1cf94a80-fdbc-11ea-8862-d5a802c85a84.png)
+
+Reboot and try the same thing again.
+
+Once the system shuts down, make sure to unmount any remote ISOs and create a snapshot of the system similar to how we made snapshots in the past
 
