@@ -50,6 +50,17 @@ to add new user to admin group
 
 Add-LocalGroupMember -Group "Administrators" -Member "deployer"
 
+### SSH
+
+Now we want to setup ssh access.
+
+install ssh with this command
+
+![image](https://user-images.githubusercontent.com/47860616/94066053-ee7a7000-fdb9-11ea-91a1-bfcd88e8e871.png)
+
+![image](https://user-images.githubusercontent.com/47860616/94065789-917eba00-fdb9-11ea-8e0e-65b531d4fb0d.png)
+
+Use these three commands to start, enable on startup, and enable user credentials to be accepted through the command line.
 
 
 
