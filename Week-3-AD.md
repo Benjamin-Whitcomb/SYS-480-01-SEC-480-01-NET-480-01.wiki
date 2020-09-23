@@ -104,8 +104,13 @@ once logged into your ssh session we will start setting up Active Directory prop
 
 ### Setting NTP servers
 
-stop the time service with
+stop the time service with 'net stop w32time'
 
+w32tm /config /syncfromflags:manual /manualpeerlist:"0.us.pool.ntp.org,1.us.pool.ntp.org,2.us.pool.ntp.org,3.us.pool.ntp.org"
+
+w32tm /config /reliable:yes
+
+net start w32time
 
 Install ADDS
 
