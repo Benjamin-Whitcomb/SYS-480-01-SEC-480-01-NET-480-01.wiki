@@ -36,15 +36,15 @@ Use this menu to change the Time Zone, change updates to manual, and install all
 
 ### Making a user 
 
-Now that everything is updated, we need to create a user through powershell
+Now that everything is updated, we need to create a deployer user through powershell
 
 The commands for this are as follows:
 
-'New-LocalUser -Name ["username"] -Password [password]'
+'New-LocalUser -Name "deployer" -Password [password]'
 
 to add new user to admin group
 
-Add-LocalGroupMember -Group "Administrators" -Member ["New user"]
+Add-LocalGroupMember -Group "Administrators" -Member "deployer"
 
 
 
