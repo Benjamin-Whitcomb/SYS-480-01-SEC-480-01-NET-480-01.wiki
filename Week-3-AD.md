@@ -24,6 +24,31 @@ You should see this if it works.
 
 (Its rebooting)
 
+You should now be in sysprep mode with this box on your screen.
+
+![image](https://user-images.githubusercontent.com/47860616/94054236-67bd9700-fda9-11ea-99d4-51a7d183b768.png)
+
+Dont mind this for now, use power shell to enter sconfig mode with command 'sconfig'
+
+![image](https://user-images.githubusercontent.com/47860616/94054414-a2bfca80-fda9-11ea-9611-ae8b408c96b7.png)
+
+Use this menu to change the Time Zone, change updates to manual, and install all updates. This will take some time.
+
+### Making a user 
+
+Now that everything is updated, we need to create a user through powershell
+
+The commands for this are as follows:
+
+'New-LocalUser -Name ["username"] -Password [password]'
+
+to add new user to admin group
+
+Add-LocalGroupMember -Group "Administrators" -Member ["New user"]
+
+
+
+
 
 
 
