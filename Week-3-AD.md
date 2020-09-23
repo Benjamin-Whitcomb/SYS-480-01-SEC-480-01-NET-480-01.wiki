@@ -66,6 +66,17 @@ Use this command to make powershell the default for ssh connections
 
 ![image](https://user-images.githubusercontent.com/47860616/94066877-13231780-fdbb-11ea-93e5-e27273116a3a.png)
 
+### Final cleanup
+
+Now we just want to use the disk cleanup tool, check everything and let it run.
+
+![image](https://user-images.githubusercontent.com/47860616/94067297-a9573d80-fdbb-11ea-8790-9db436ad1556.png)
+
+You may have some system restore and shadow copies to remove so double check that in the disck cleanup tool.
+
+Finally we are going to generalize the system and shutdown. In the box we didnt touch do as shown and hit ok.
+
+![image](https://user-images.githubusercontent.com/47860616/94067446-ddcaf980-fdbb-11ea-85a3-eef3825249cb.png)
 
 
 
