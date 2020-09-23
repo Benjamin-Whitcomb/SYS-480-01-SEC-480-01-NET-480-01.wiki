@@ -86,3 +86,13 @@ Reboot and try the same thing again.
 
 Once the system shuts down, make sure to unmount any remote ISOs and create a snapshot of the system similar to how we made snapshots in the past
 
+### Actual AD
+
+We are going to be doing most of our config through ssh however we need to get the system on the network first.
+
+Change the network adapter to WAN and spin it up.
+
+Once logged in, change the network settings as such.
+
+![image](https://user-images.githubusercontent.com/47860616/94070960-1b7e5100-fdc1-11ea-89f5-65834ae58ca3.png)
+
