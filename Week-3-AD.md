@@ -96,3 +96,12 @@ Once logged in, change the network settings as such.
 
 ![image](https://user-images.githubusercontent.com/47860616/94070960-1b7e5100-fdc1-11ea-89f5-65834ae58ca3.png)
 
+From this point forward we can use ssh from our xubuntu VM.
+
+Use the command 'ssh administrator@10.0.17.4' and enter your password.
+
+once logged into your ssh session we will start setting up Active Directory proper.
+
+![image](https://user-images.githubusercontent.com/47860616/94071593-300f1900-fdc2-11ea-8de2-d6f823d221fe.png)
+
+
