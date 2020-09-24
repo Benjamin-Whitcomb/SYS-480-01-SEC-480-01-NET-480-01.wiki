@@ -1,21 +1,14 @@
 # Architecture and Inventory
 
 | System      | Network | Address      | Notes       |
-
+|-------------|---------|--------------|-------------|
 | super-ipmi2 | FOSTER  | 192.168.3.27 | Milestone 1 |
-
 | super2      | FOSTER  | 192.168.3.12 | esxi server |   
-
-| 480-fw      | FOSTER  | 192.168.3.42 |             |
-  
+| 480-fw      | FOSTER  | 192.168.3.42 |             | 
 |             | 480-WAN | 10.0.17.2    |             |
-
 | vcenter     | 480-WAN | 10.0.17.3    |             |
-
 | 480-dc      | 480-WAN | 10.0.17.4    |             |
-
-| xubuntu-wan | 480-WAN | 10.0.17.100  |             |
-  
+| xubuntu-wan | 480-WAN | 10.0.17.100  |             |  
 | WAN DHCP    | 480-WAN | 17.101-150   |             |
 
 
