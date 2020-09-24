@@ -108,17 +108,32 @@ stop the time service with 'net stop w32time'
 
 w32tm /config /syncfromflags:manual /manualpeerlist:"0.us.pool.ntp.org,1.us.pool.ntp.org,2.us.pool.ntp.org,3.us.pool.ntp.org"
 
-w32tm /config /reliable:yes
+### DHCP
 
-net start w32time
+**Install-WindowsFeature DHCP -IncludeManagementTools**
 
-Install ADDS
+create dhcp security groups
 
-![image](https://user-images.githubusercontent.com/47860616/94071593-300f1900-fdc2-11ea-8de2-d6f823d221fe.png)
+**netsh dhcp add securitygroups**
 
-Create a new forest and install DNS
+Then restart the dhcp server with
 
-![image](https://user-images.githubusercontent.com/47860616/94071960-c93e2f80-fdc2-11ea-9c36-a6113f38fe76.png)
+restart-service dhcpserver
+
+create a new dhcp scope
+
+![image](https://user-images.githubusercontent.com/47860616/94085369-e3353d80-fdd5-11ea-98a5-0ba1bf19c32c.png)
+
+Set the router and dns server for the new scope
+
+![image](https://user-images.githubusercontent.com/47860616/94085540-69518400-fdd6-11ea-8f14-4eb5a9326011.png)
+
+### Adding DNS records
+
+we need to create a reverse lookup zone for the forest we made earlier.
+
+![image](https://user-images.githubusercontent.com/47860616/94085811-1deba580-fdd7-11ea-925b-8ac0b2f48d2a.png)
+
 
 
 
