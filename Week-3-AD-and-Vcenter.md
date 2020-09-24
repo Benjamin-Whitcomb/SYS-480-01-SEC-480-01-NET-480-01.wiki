@@ -4,4 +4,4 @@ This milestone wasnt too bad but I made a few mistakes that really made it take 
 
 # 3.2 vcenter
 
-WiP
+This part went very smoothly, not a single hiccup which was great considering the previous part took me the better part of the day.
