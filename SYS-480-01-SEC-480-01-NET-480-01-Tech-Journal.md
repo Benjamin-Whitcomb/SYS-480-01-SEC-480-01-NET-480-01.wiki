@@ -1,6 +1,27 @@
 # Architecture and Inventory
 
-
+| | Citation |
+| -- | -- |
+| 
+|  |
+|
+| |  
+| 
+| | 
+| 
+| | 
+| 
+| | 
+| 
+| | 
+| 
+| | 
+|  
+| | 
+| 
+| | 
+| 
+| | 
 
 # Topic
 
