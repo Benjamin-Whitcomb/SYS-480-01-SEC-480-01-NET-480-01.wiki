@@ -132,6 +132,10 @@ Set the router and dns server for the new scope
 
 we need to create a reverse lookup zone for the forest we made earlier.
 
+Add-DnsServerPrimaryZone -NetworkID "10.1.0.0/24" -ReplicationScope "Forest"
+
+then add the A record
+
 ![image](https://user-images.githubusercontent.com/47860616/94085811-1deba580-fdd7-11ea-925b-8ac0b2f48d2a.png)
 
 
