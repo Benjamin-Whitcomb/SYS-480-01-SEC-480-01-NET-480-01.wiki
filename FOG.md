@@ -70,7 +70,23 @@ before finalizing everything, ssh in from another machine so we can add the fire
 
 ![image](https://user-images.githubusercontent.com/47860616/95396235-77230100-08ce-11eb-852e-7da9356f7bd9.png)
 
+to add these simply ues the firewall-cmd command
 
+**firewall-cmd --add-service=(service) --permanent**
+
+You should also change ownership of the images directory so that fog can write to it
+
+**chown -R root:fogproject /images**
+
+Once all that is settled browse to the url provided at the end of the fog install
+
+Click Install/Update now
+
+Press enter to continue the install.
+
+Once finished go back to the browser and login with the default username and password which we need to change asap because they are awful.
+
+This can be found under users --> list all users --> fog--> change password
 
 
 
