@@ -28,3 +28,16 @@ Now that everything is installed and working we are going to use powershell to i
 
 say yes to all and let it go, this may take some time.
 
+Once installed, you can double check the installation with
+
+**Get-Module VMWare.PowerCI -ListAvailable**
+
+Now we need to do a few housekeeping things.
+
+First, we need to ignore bad certs
+
+**Set-PowerCLIConfiguration -InvalidCertificateAction Ignore**
+
+and then we need to stop participating in the vmware ceip
+
+**Set-PowerCLIConfiguration -ParticipateInCeip $false -Scope User**
