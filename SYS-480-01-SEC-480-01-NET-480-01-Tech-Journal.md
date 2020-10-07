@@ -22,4 +22,6 @@
 
 ## [vCenter](https://github.com/Benjamin-Whitcomb/SYS-480-01-SEC-480-01-NET-480-01/wiki/week-3-vcenter)
 
+## [centos](https://github.com/Benjamin-Whitcomb/SYS-480-01-SEC-480-01-NET-480-01/wiki/Baseline-Centos-and-First-Boot#baseline-centos-and-first-boot)
+
 [Home](https://github.com/Benjamin-Whitcomb/SYS-480-01-SEC-480-01-NET-480-01/wiki)
