@@ -24,4 +24,6 @@
 
 ## [centos](https://github.com/Benjamin-Whitcomb/SYS-480-01-SEC-480-01-NET-480-01/wiki/Baseline-Centos-and-First-Boot#baseline-centos-and-first-boot)
 
+## [powercli](https://github.com/Benjamin-Whitcomb/SYS-480-01-SEC-480-01-NET-480-01/wiki/Powershell,-PowerCLI-and-vCenter-Connection)
+
 [Home](https://github.com/Benjamin-Whitcomb/SYS-480-01-SEC-480-01-NET-480-01/wiki)
