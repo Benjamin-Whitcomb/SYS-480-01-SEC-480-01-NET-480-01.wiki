@@ -1,0 +1,3 @@
+# week 4 and 5
+
+lot more issues this week but most have been dealt with. First I couldnt get into my super2 because I forgot my password, but turns out there is actualy a failed login timeout so I just had to wait. Everything else went well after that until fog captures. Centos worked just fine but any attempt to capture ubuntu didnt work. Im still not sure what the problem is but its not fog because I could capture and deploy centos.
