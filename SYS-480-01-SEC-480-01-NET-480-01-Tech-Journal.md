@@ -10,6 +10,7 @@
 | 480-dc      | 480-WAN | 10.0.17.4    |             |
 | xubuntu-wan | 480-WAN | 10.0.17.100  |             |  
 | WAN DHCP    | 480-WAN | 17.101-150   |             |
+| FOG         | 480-WAN | 10.0.17.5    |             |
 
 **[Network Diagram](https://drive.google.com/file/d/1cqVzWrx29A3blGBngk4EZUSTMuqHzJ8v/view?usp=sharing)**
 
