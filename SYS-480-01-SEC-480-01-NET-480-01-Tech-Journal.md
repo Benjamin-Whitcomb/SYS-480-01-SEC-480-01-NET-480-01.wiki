@@ -31,4 +31,6 @@
 
 ## [fog capture](https://github.com/Benjamin-Whitcomb/SYS-480-01-SEC-480-01-NET-480-01/wiki/FOG-Capture)
 
+## [SSO and AD](https://github.com/Benjamin-Whitcomb/SYS-480-01-SEC-480-01-NET-480-01/wiki/AD-as-SSO)
+
 [Home](https://github.com/Benjamin-Whitcomb/SYS-480-01-SEC-480-01-NET-480-01/wiki)
