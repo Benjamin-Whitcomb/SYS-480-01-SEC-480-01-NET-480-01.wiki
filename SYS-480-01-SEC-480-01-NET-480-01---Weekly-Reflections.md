@@ -5,7 +5,7 @@
 ## Week 4
 ## [week 4 and 5](https://github.com/Benjamin-Whitcomb/SYS-480-01-SEC-480-01-NET-480-01/wiki/week-4)
 ## Week 6
-## Deliverable 6, 7, 8.
+## [Milestones 6, 7, and 8](https://github.com/Benjamin-Whitcomb/SYS-480-01-SEC-480-01-NET-480-01/wiki/deliverable-6-7-8)
 ## [Milestone 9](https://github.com/Benjamin-Whitcomb/SYS-480-01-SEC-480-01-NET-480-01/wiki/deliverable-9-reflect)
 
 
