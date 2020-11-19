@@ -14,3 +14,8 @@ We can get our subnet ID with aws ec2 describe-subnet
 "SubnetId": "subnet-230cc212",
 "VpcId": "vpc-e55a8d98",
 
+### Launching an instance
+
+You can browse the many OS options by click launch instance on the aws dashboard
+
+
