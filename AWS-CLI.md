@@ -9,3 +9,8 @@ The commands I ran is:
 aws ec2 authorize-security-group-ingress --group-name 480SecurityGroup --cidr 0.0.0.0/0 --port 22
 aws ec2 authorize-security-group-ingress --group-name 480SecurityGroup --cidr 0.0.0.0/0 --port 443
 
+
+We can get our subnet ID with aws ec2 describe-subnet
+"SubnetId": "subnet-230cc212",
+"VpcId": "vpc-e55a8d98",
+
