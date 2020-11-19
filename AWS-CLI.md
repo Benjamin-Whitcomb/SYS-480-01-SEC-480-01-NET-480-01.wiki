@@ -26,4 +26,6 @@ To do this we need to grab the ami which is:
 
 ami-0885b1f6bd170450c
 
+We also need our security groupID which we can find in various ways, I just looked on the GUI.
 
+sg-0245abc8a7e400d19
