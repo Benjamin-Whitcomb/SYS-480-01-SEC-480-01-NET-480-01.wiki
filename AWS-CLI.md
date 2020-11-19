@@ -18,4 +18,12 @@ We can get our subnet ID with aws ec2 describe-subnet
 
 You can browse the many OS options by click launch instance on the aws dashboard
 
+![image](https://user-images.githubusercontent.com/47860616/99612870-81174400-29e4-11eb-90e1-281c320300b4.png)
+
+We are going to use the Ubuntu 20.04 image.
+
+To do this we need to grab the ami which is:
+
+ami-0885b1f6bd170450c
+
 
