@@ -32,4 +32,4 @@ sg-0245abc8a7e400d19
 
 We need to use the aws ec2 run-instances module, the command is as such.
 
-aws ec2 run-instances --image-id ami-0885b1f6bd170450c --instance-type t2.micro --count 1 --subnet-id subnet-230cc212 --key-name aws-480 
+aws ec2 run-instances --image-id ami-0885b1f6bd170450c --instance-type t2.micro --count 1 --subnet-id subnet-230cc212 --key-name aws-480 --security-group-ids sg-0245abc8a7e400d19
