@@ -33,3 +33,18 @@ sg-0245abc8a7e400d19
 We need to use the aws ec2 run-instances module, the command is as such.
 
 aws ec2 run-instances --image-id ami-0885b1f6bd170450c --instance-type t2.micro --count 1 --subnet-id subnet-230cc212 --key-name aws-480 --security-group-ids sg-0245abc8a7e400d19
+
+Once that it up, we can use
+
+aws ec2 describe-instances
+
+to see our instances, we need to do this to find our public dns name. 
+
+ec2-100-25-180-17.compute-1.amazonaws.com
+
+Finally all we need to do is connect:
+
+ssh -i /path/to/privatekey/ ubuntu@ec2-100-25-180-17.compute-1.amazonaws.com
+
+Make sure you set a passphrase for you keys, aws wont let you use unsecured keys.
+
