@@ -48,3 +48,5 @@ ssh -i /path/to/privatekey/ ubuntu@ec2-100-25-180-17.compute-1.amazonaws.com
 
 Make sure you set a passphrase for you keys, aws wont let you use unsecured keys.
 
+
+
