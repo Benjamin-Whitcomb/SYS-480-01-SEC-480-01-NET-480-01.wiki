@@ -1,0 +1,1 @@
+This week was a nice break, but was actually super cool. Freenom is amazong, actually. I have done the usual shenanigans that accompany buying a linking a domain to a server and freenom was not only free, but the easiest thing ive ever done. No problems this week and it was a fun one.
