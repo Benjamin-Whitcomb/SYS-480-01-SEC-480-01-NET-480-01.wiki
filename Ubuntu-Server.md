@@ -53,3 +53,9 @@ Now we install the docker engine packages.
 _sudo apt-get update_
 
 _sudo apt-get install docker-ce docker-ce-cli containerd.io_
+
+Once installed you should be able to test it with 
+
+_sudo docker run hello-world_
+
+![image](https://user-images.githubusercontent.com/47860616/100940546-2393f480-34c6-11eb-927f-12665b629785.png)
