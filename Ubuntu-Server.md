@@ -43,3 +43,7 @@ then
 _sudo apt-key fingerprint 0EBFCD88_
 
 (You may get a depricated error, this is fine)
+
+Finally, before we actually install the docker package we need to do this
+
+_sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"_
