@@ -32,7 +32,7 @@ first run  _sudo apt-get update_
 
 Then we are going to intall a few packages with this command:
 
-_ $ sudo apt-get install apt-transport-https ca-certificates curl gnupg-agent software-properties-common_
+_sudo apt-get install apt-transport-https ca-certificates curl gnupg-agent software-properties-common_
 
 Once done we need to add docker's offial key
 
