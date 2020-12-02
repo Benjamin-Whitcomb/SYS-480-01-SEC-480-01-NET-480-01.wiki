@@ -20,4 +20,21 @@ Once it goes through the process it will need to reboot.
 
 After reboot you should be all set.
 
+### Docker Install
+
+Now we are going to install docker on our new server.
+
+https://docs.docker.com/engine/install/ubuntu/
+
+This is the docker guide for install, we will follow this with a few changes because we are using the .10 version of ubuntu-server.
+
+first run  _sudo apt-get update_
+
+Then we are going to intall a few packages with this command:
+
+_ $ sudo apt-get install apt-transport-https ca-certificates curl gnupg-agent software-properties-common_
+
+Once done we need to add docker's offial key
+
+$ curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
 
