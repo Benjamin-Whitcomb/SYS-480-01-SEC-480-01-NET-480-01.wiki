@@ -36,5 +36,5 @@ _sudo apt-get install apt-transport-https ca-certificates curl gnupg-agent softw
 
 Once done we need to add docker's offial key
 
-$ curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+_curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -_
 
