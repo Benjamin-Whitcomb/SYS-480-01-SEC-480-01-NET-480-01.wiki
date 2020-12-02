@@ -38,3 +38,8 @@ Once done we need to add docker's offial key
 
 _curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -_
 
+then
+
+_sudo apt-key fingerprint 0EBFCD88_
+
+(You may get a depricated error, this is fine)
