@@ -62,7 +62,18 @@ _sudo docker run hello-world_
 
 ### Docker Compose
 
-Simple command here
+Simple few commands here
 
-_sudo curl -L "https://github.com/docker/compose/releases/download/1.27.4/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
-_
+_sudo curl -L "https://github.com/docker/compose/releases/download/1.27.4/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose_
+
+_sudo chmod +x /usr/local/bin/docker-compose_
+
+_sudo ln -s /usr/local/bin/docker-compose /usr/bin/docker-compose_
+
+You can check your version and installation with
+
+docker-compose -v
+
+![image](https://user-images.githubusercontent.com/47860616/100941626-efb9ce80-34c7-11eb-89e8-61b117d8e05f.png)
+
+
