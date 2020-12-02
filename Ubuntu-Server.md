@@ -46,4 +46,10 @@ _sudo apt-key fingerprint 0EBFCD88_
 
 Finally, before we actually install the docker package we need to do this
 
-_sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"_
+_sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu **focal** stable"_ (This is the .10 change)
+
+Now we install the docker engine packages.
+
+_sudo apt-get update_
+
+_sudo apt-get install docker-ce docker-ce-cli containerd.io_
