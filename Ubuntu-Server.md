@@ -15,3 +15,9 @@ Once here, power cycle the machine.
 On reboot press f11 to enter boot and choose the virtual disk we just mounted to begin installation of Ubuntu server.
 
 Follow the installer and create a deployer user. 
+
+Once it goes through the process it will need to reboot.
+
+After reboot you should be all set.
+
+
