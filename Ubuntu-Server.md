@@ -13,3 +13,5 @@ Click save, then go ahead and move to remote control and then html5.
 Once here, power cycle the machine.
 
 On reboot press f11 to enter boot and choose the virtual disk we just mounted to begin installation of Ubuntu server.
+
+Follow the installer and create a deployer user. 
