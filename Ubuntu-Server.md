@@ -76,4 +76,22 @@ docker-compose -v
 
 ![image](https://user-images.githubusercontent.com/47860616/100941626-efb9ce80-34c7-11eb-89e8-61b117d8e05f.png)
 
+### SSHFS
 
+Now we are going to setup sshfs between an xubuntu box and our server. We first want to get our git repo cloned and setup on our new server.
+
+Once we have this setup we need to install sshfs on xubuntu with
+
+sudo apt-get install sshfs
+
+Once installed we need to make a mount directory, this is where we will access our files on the remote server.
+
+mkdir super2-mount
+
+then using a directory on the remote server, we create a connection with
+
+sshfs ben-adm@super2:path/to/directory super2-mount
+
+and thats it, now everythig in that remote directory, should show up on the local mount and vice versa. 
+
+This basically means we can modify our remote git repo via our visual studio code application, even though its stored on a non-gui server.
