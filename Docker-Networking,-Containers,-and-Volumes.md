@@ -14,4 +14,16 @@ _docker container ls_
 
 ![image](https://user-images.githubusercontent.com/47860616/101784183-2ba4f300-3ac9-11eb-8b05-ac02921ce136.png)
 
+Now we want to create a new bridged network
+
+_docker network create --driver bridge 480-bridge_
+
+we can see the details of this new network with
+
+_docker network inspect 480-bridge_
+
+Now we need to spin up one more nginx container on the new network.
+
+_docker container run -it -d --name nginx5 ---network 480-bridge nginx:alpine_
+
 
