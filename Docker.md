@@ -68,3 +68,11 @@ and now wordpress
 
 _docker container run --detach --tty --interactive --name wp1 --network 480-wordpress --publish 80:80 --env WORDPRESS_DB_HOST=mysql1:3306 --env WORDPRESS_DB_NAME=wordpress --env WORDPRESS_DB_USER=wordpress --env WORDPRESS_DB_PASSWORD=P@ssword! wordpress_
 
+### Docker-Compose
+
+My docker compose file is available in the repo
+
+to execute it simply type
+
+_docker-compose up -d_
+
