@@ -26,4 +26,13 @@ Now we need to spin up one more nginx container on the new network.
 
 _docker container run -it -d --name nginx5 ---network 480-bridge nginx:alpine_
 
+To enter an interactive shell with your containers you can use
+
+_docker container exec -it nginx5 ash_
+
+Now we need to move all our containers to the new network 
+
+_docker network disconnect bridge nginx1_
+
+_docker network connect 480-bridge nginx1_
 
