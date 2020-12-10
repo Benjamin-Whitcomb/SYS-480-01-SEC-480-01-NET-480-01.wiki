@@ -1,4 +1,4 @@
-## Docker Networking, Containers, and Volumes
+### Docker Networking, Containers, and Volumes
 
 First thing we need to do is actually make a few containers, for this we are going to be making four nginx containers named nginx1-4
 
@@ -35,4 +35,18 @@ Now we need to move all our containers to the new network
 _docker network disconnect bridge nginx1_
 
 _docker network connect 480-bridge nginx1_
+
+### Exposing Ports
+
+So we are going to spin up a new nginx container for this, so we can remove all our old ones with
+
+_docker container rm -f nginx1 nginx2 nginx3 nginx4 nginx5_
+
+Now we want to add a new container, this time with port 80 exposed, we are also going to put it on our 480-bridge network.
+
+_docker container run -it -d --name nginx-exposed --publish 80:80 --network 480-bridge nginx:alpine_
+
+We can also do this using the host network
+
+_docker container run -it -d --name nginx-exposed  --network host nginx:alpine_
 
