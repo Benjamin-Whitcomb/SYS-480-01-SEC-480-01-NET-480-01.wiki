@@ -50,3 +50,13 @@ We can also do this using the host network
 
 _docker container run -it -d --name nginx-exposed  --network host nginx:alpine_
 
+### Wordpress
+
+So we are going to remove everything we have done so far, delete your containers manually as above, then we use
+
+_docker system prune -a_
+
+Once thats done we need to create a new bridge network called 480-wordpress.
+
+_docker network create --driver bridge 480-wordpress_
+
