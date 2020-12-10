@@ -60,3 +60,6 @@ Once thats done we need to create a new bridge network called 480-wordpress.
 
 _docker network create --driver bridge 480-wordpress_
 
+Now we need to install mysql
+
+_docker container run --detach --tty --interactive --name mysql1 --network 480-wordpress --env MYSQL_ROOT_PASSWORD=password --env MYSQL_DATABASE=wordpress --env MYSQL_USER=wordpress --env MYSQL_PASSWORD=password mysql:5.7_
