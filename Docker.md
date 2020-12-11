@@ -76,3 +76,13 @@ to execute it simply type
 
 _docker-compose up -d_
 
+### Bind mounts
+
+First we need to make a directory, I called mine bind-mount
+
+In this directory, make a simple html document.
+
+Once that is all set we want to back out a directory and run a docker container
+
+_docker container run --detach --name apache1 --publish 80:80 -v /home/ben-adm/bind-mount:/usr/local/apache2_
+
